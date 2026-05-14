@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+clinical_trials.db
+report_*.md
+success_list.html
+detail_sample.html
+*.png
+EOF
